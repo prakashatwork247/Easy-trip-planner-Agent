@@ -1,0 +1,5 @@
+{
+  "name": "Easy Trip Planner Agent",
+  "description": "An intelligent, reliable, and effortless way to plan safe, fast, and cost-effective trips using AI. The system requires only a start and end location from the user and automatically determines the cheapest and fastest travel options, along with a personalized packing list and a generated image of the destination.",
+  "requestFramePermissions": []
+}
